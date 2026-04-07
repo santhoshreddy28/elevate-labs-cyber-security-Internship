@@ -56,6 +56,11 @@ A lightweight firewall built using Python and Scapy to monitor and control netwo
 👉 https://github.com/santhoshreddy28/internship-task8-working-with-VPNs
 
 ---
+📜 Certification
+
+🎓 Cyber Security Internship Certificate
+
+👉 https://drive.google.com/file/d/1MKwRzJbM-04JmTe-7ceKRMBSaV3sPOET/view
 
 ## 🧠 Skills Gained
 
